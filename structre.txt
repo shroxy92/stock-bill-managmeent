@@ -1,0 +1,15 @@
+assetflow-dashboard/
+├── index.html               # Main dashboard UI
+├── assets/
+│   ├── css/
+│   │   └── styles.css       # Custom styles (sidebar, cards, charts)
+│   ├── js/
+│   │   ├── charts.js        # Chart.js config
+│   │   └── interactivity.js # Sidebar active state, ripple, etc.
+│   └── icons/               # Optional SVGs or custom icons
+├── api/                     # Backend endpoints
+│   ├── metrics.php          # PHP version
+│   config/
+│   └── db.php
+    database
+    └── schema.sql                # Setup instructions

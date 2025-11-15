@@ -1,0 +1,45 @@
+<?php 
+$ID = "id";
+$VENDOR_NAME = "Vendor_Name";
+$REGULAR_ADHOK_NOT_ACTIVE = "Regular_Adhok_Not_Active";
+$SERVICE_NATURE_AS_PER_TRADE_LICENSE = "Service_Nature_As_Per_Trade_License";
+$SERVICE_NATURE_SHOULD_BE_AS_PER_JOB_NATURE = "Service_Nature_Should_Be_As_Per_Job_Nature";
+$TIN = "TIN";
+$BIN = "BIN";
+$TRADE_LICENSE = "Trade_License";
+$SPECIAL_CERTIFICATE = "Special_Certificate";
+$CONTRACT_REF = "Contract_Ref";
+$GENERAL_CONTACT_PERSON_NAME = "General_Contact_person_Name";
+$GENERAL_CONTACT_PERSON_DESIGNATION = "General_Contact_Person_Designation";
+$PHONE = "Phone";
+$E_MAIL = "E_mail";
+$ACCOUNTS_RELATED_PERSON = "Accounts_Related_Person";
+$DESIGNATION = "Designation";
+$PHONE_1 = "Phone_1";
+$E_MAIL_1 = "E_mail_1";
+$OFFICE_ADDRESS = "Office_Address";
+$ADDRESS_VERIFIED_BY = "Address_verified_by";
+$TAX_SERVICE_NAME = "Tax_Service_Name";
+$VAT_SERVICE_PRODUCT_NAME = "VAT_Service_Product_Name";
+$TDS_APPLICABLE = "TDS_Applicable";
+$TDS_RATE = "TDS_Rate";
+$TDS_REF_SECTION = "TDS_Ref_Section";
+$QUICK_REF = "Quick_Ref";
+$SPECIAL_CIRCULAR_ON_TDS = "Special_Circular_on_TDS";
+$REMARKS_ON_TDS = "Remarks_on_TDS";
+$VAT_APPLICABLE = "VAT_Applicable";
+$VAT_RATE = "Vat_Rate";
+$VDS_APPLICABLE = "VDS_Applicable";
+$SERVICE_CODE_HS_CODE_FOR_VAT = "Service_code_HS_code_for_VAT";
+$SPECIAL_CIRCULARS_FOR_VAT = "Special_Circulars_for_VAT";
+$REMARKS = "Remarks";
+$PRESENT_SCENARIO_ON_TDS = "Present_Scenario_on_TDS";
+$RECOMMENDATION_ON_TDS = "Recommendation_on_TDS";
+$ACTION_TO_BE_TAKEN_BY = "Action_to_be_taken_by";
+$PRESENT_SCENARIO_VAT = "Present_Scenario_VAT";
+$RECOMMENDATION_ON_VAT_ = "Recommendation_on_VAT_";
+$ACTION_TO_BE_TAKEN_BY_1 = "Action_to_be_taken_by_1";
+$REMARKS_1 = "Remarks_1";
+$UNNAMED__40 = "Unnamed__40";
+
+?>

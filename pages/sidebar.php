@@ -1,0 +1,29 @@
+<div class="col-md-2 sidebar d-flex flex-column">
+  <h4 class="py-4">AssetFlow
+    <hr>
+  </h4>
+  <a href="dashboard.php" class="<?= ($activePage == 'dashboard') ? 'active' : '' ?>">
+    <i class="bi bi-speedometer2 me-2"></i> Dashboard
+  </a>
+  <a href="assets.php" class="<?= ($activePage == 'assets') ? 'active' : '' ?>">
+    <i class="bi bi-box-seam me-2"></i> Assets
+  </a>
+  <a href="inventory.php" class="<?= ($activePage == 'inventory') ? 'active' : '' ?>">
+    <i class="bi bi-archive me-2"></i> Inventory
+  </a>
+  <a href="category.php" class="<?= ($activePage == 'category') ? 'active' : '' ?>">
+    <i class="bi bi-archive me-2"></i> Category
+  </a>
+    <a href="sub_category.php" class="<?= ($activePage == 'sub_category') ? 'active' : '' ?>">
+    <i class="bi bi-archive me-2"></i> Sub Category
+  </a>
+  <a href="purchases.php" class="<?= ($activePage == 'purchases') ? 'active' : '' ?>">
+    <i class="bi bi-cart-check me-2"></i> Purchases
+  </a>
+  <!-- <a href="depreciation.php" class="<?= ($activePage == 'depreciation') ? 'active' : '' ?>">
+    <i class="bi bi-bar-chart-line me-2"></i> Depreciation
+  </a> -->
+  <a href="test.php" class="<?= ($activePage == 'bill') ? 'active' : '' ?>">
+    <i class="bi bi-file-earmark-text me-2"></i> Bill
+  </a>
+</div>
