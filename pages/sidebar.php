@@ -20,9 +20,15 @@
   <a href="purchases.php" class="<?= ($activePage == 'purchases') ? 'active' : '' ?>">
     <i class="bi bi-cart-check me-2"></i> Purchases
   </a>
+  <a href="inventory_details.php" class="<?= ($activePage == 'archive') ? 'active' : '' ?>">
+    <i class="bi bi-cart-check me-2"></i>Inventory Archive
+  </a>
   <!-- <a href="depreciation.php" class="<?= ($activePage == 'depreciation') ? 'active' : '' ?>">
     <i class="bi bi-bar-chart-line me-2"></i> Depreciation
   </a> -->
+    <a href="vendor_list.php" class="<?= ($activePage == 'vendor') ? 'active' : '' ?>">
+    <i class="bi bi-file-earmark-text me-2"></i> Vendor Archive
+  </a>
   <a href="test.php" class="<?= ($activePage == 'bill') ? 'active' : '' ?>">
     <i class="bi bi-file-earmark-text me-2"></i> Bill
   </a>

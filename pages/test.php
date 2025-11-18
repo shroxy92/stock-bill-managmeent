@@ -218,7 +218,7 @@
                     aria-label="Close"></button>
                 </div>
                 <div class="modal-body">
-                  <form action="submit_bill.php" method="POST" class="p-3">         
+                  <form action="submit_bill.php" method="POST" class="p-3">
                     <!-- Step 1 -->
                     <div class="p-3 mb-4 rounded bg-light">
                       <h6 class="fw-semibold text-secondary mb-3"><i class="bi bi-person-badge me-2"></i>Vendor Details
@@ -228,14 +228,14 @@
                         </div>
                         <div class="col-md-8"><input class="form-control" placeholder="Vendor Name" name="vendor_name"
                             required></div>
-                            <div class="col-md-4">
+                        <div class="col-md-4">
                           <select name="payment_type" class="form-select">
                             <option selected disabled>Payment Type?</option>
                             <option value="1">Cash</option>
                             <option value="2">Check</option>
                             <option value="3">PO</option>
                           </select>
-                        </div>                        
+                        </div>
                       </div>
                     </div>
 
@@ -254,7 +254,7 @@
                         </div>
                         <div class="col-md-4"><input class="form-control" placeholder="Mushok No." name="mushok_no">
                         </div>
-                       <div class="col-md-4"><input class="form-control" placeholder="BIN" name="bin"></div>
+                        <div class="col-md-4"><input class="form-control" placeholder="BIN" name="bin"></div>
 
                         <div class="col-md-4"><input type="number" class="form-control" placeholder="Applicable VDS (%)"
                             name="applicable_vds"></div>
@@ -269,7 +269,7 @@
                       <div class="row g-3">
                         <div class="col-md-4"><input class="form-control" placeholder="Tax Service Name"
                             name="tax_service"></div>
-                            <div class="col-md-4">
+                        <div class="col-md-4">
                           <select name="need_proof_return" class="form-select">
                             <option selected disabled>Need Proof of Return?</option>
                             <option value="1">Yes</option>
@@ -284,7 +284,7 @@
                             <option value="0">No</option>
                           </select>
                         </div>
-                      
+
                         <div class="col-md-4"><input type="number" class="form-control" placeholder="Applicable TDS (%)"
                             name="applicable_tds"></div>
                         <div class="col-md-4"><input type="number" class="form-control" placeholder="TDS Amount"
@@ -298,8 +298,8 @@
                       <div class="row g-3">
                         <div class="col-md-4"><input type="number" class="form-control" placeholder="Amount Before VAT"
                             name="amount_before_vat"></div>
-                        <div class="col-md-4"><input type="number" class="form-control" placeholder="Gross Amount Inc. Vat"
-                            name="gross_amount"></div>
+                        <div class="col-md-4"><input type="number" class="form-control"
+                            placeholder="Gross Amount Inc. Vat" name="gross_amount"></div>
                         <div class="col-md-4"><input type="number" class="form-control" placeholder="Other Adjustment"
                             name="other_adjustment"></div>
                         <div class="col-md-4"><input type="number" class="form-control text-success fw-bold"

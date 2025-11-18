@@ -58,7 +58,7 @@
 <body>
   <div class="container-fluid">
     <div class="row min-vh-100">
-      <!-- Login Section -->
+      <!-- Login Section -->                            
       <div class="col-lg-6 d-flex align-items-center justify-content-center">
         <div class="login-card w-100 mx-4 mx-md-5" style="max-width: 400px;">
           <div class="text-center mb-4">

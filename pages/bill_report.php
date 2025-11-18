@@ -1,5 +1,5 @@
 <?php
-include 'db.php';
+//include 'db.php';
 /*$ref = $_GET['ref'] ?? '';
 $stmt = $pdo->prepare("SELECT * FROM bills WHERE ref_no = ?");
 $stmt->execute([$ref]);
@@ -37,86 +37,132 @@ if (!$bill) {
 <head>
   <meta charset="UTF-8">
   <title>Taxation Check Report</title>
-  <style>
-    body {
-      font-family: 'Segoe UI', sans-serif;
-      margin: 40px;
-      background: #fff;
-      color: #000;
-    }
-    .report {
-      max-width: 1000px;
-      margin: auto;
-      border: 1px solid #ccc;
-      padding: 30px;
-    }
-    .header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 30px;
-    }
-    .logo img {
-      height: 60px;
-    }
-    .title {
-      text-align: right;
-      font-size: 1.6em;
-      font-weight: bold;
-    }
-    .section {
-      margin-bottom: 25px;
-    }
-    .section h4 {
-      background: #f4f6f9;
-      padding: 8px 12px;
-      margin: 0;
-      font-size: 1.1em;
-      border-left: 4px solid #198754;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 10px;
-    }
-    td, th {
-      border: 1px solid #ccc;
-      padding: 8px 10px;
-      vertical-align: top;
-    }
-    .footer {
-      display: flex;
-      justify-content: space-between;
-      margin-top: 40px;
-    }
-    .footer div {
-      width: 45%;
-      border-top: 1px solid #000;
-      padding-top: 10px;
-      text-align: center;
-    }
-    .note {
-      text-align: center;
-      font-size: 0.9em;
-      color: #555;
-      margin-top: 20px;
-    }
-    .watermark-diagonal {
-  position: fixed;
-  top: 50%;
-  left: 50%;
-  width: 500px;
-  opacity: 0.05;
-  transform: translate(-50%, -50%) rotate(-45deg);
-  z-index: 0;
-  pointer-events: none;
+<style>
+/* Professional A4 layout (C version) */
+@page {
+    size: A4;
+    margin: 12mm;
 }
-  </style>
+
+body {
+    font-family: "Open Sans", "Segoe UI", sans-serif;
+    margin: 25px;
+    padding: 0;
+    background: #fff;
+    color: #000;
+    font-size: 10pt;
+}
+
+/* Watermark */
+.watermark {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 200px; /* Adjust size */
+    opacity: 0.05; /* Faint */
+    transform: translate(-50%, -50%);
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Container */
+.report {
+    width: 100%;
+    max-width: 190mm;
+    margin: 0 auto;
+    padding: 8mm 10mm;
+    border: 1px solid #bbb;
+    box-sizing: border-box;
+    position: relative; /* so watermark is behind */
+    z-index: 1;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+}
+
+.logo img {
+    height: 45px;
+}
+
+.title {
+    font-size: 16pt;
+    font-weight: 700;
+    text-align: right;
+    margin-left: 10px;
+}
+
+/* Section blocks */
+.section {
+    margin-bottom: 10px;
+}
+
+.section h4 {
+    background: #eef0f3;
+    padding: 5px 8px;
+    margin: 0;
+    font-size: 11pt;
+    border-left: 4px solid #198754;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 4px;
+}
+
+td, th {
+    border: 1px solid #c9c9c9;
+    padding: 5px 6px;
+    font-size: 10pt;
+    vertical-align: top;
+}
+
+/* Footer signatures */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 14mm;
+}
+
+.footer div {
+    width: 45%;
+    border-top: 1px solid #000;
+    padding-top: 5px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 10pt;
+}
+
+/* Notes */
+.note {
+    text-align: center;
+    margin-top: 6px;
+    font-size: 9pt;
+    color: #555;
+}
+
+/* Print handling */
+@media print {
+    .report {
+        page-break-inside: avoid;
+        page-break-after: always;
+    }
+}
+</style>
+
+
 </head>
 <body>
-    <div class="watermark-diagonal">
-  <img src="https://famfasolution.com/public/img/famfa_logo.png" alt="Famfa Logo" style="width:100%;">
+<div class="watermark">
+    <img src="https://famfasolution.com/public/img/famfa_logo.png" alt="Famfa Logo" style="width:100%;">
 </div>
+
 
   <div class="report">
     <div class="header">
