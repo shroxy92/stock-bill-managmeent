@@ -1,7 +1,7 @@
 <?php
-include 'db.php';
+include '../config/db.php';
 $ref = $_GET['ref'] ?? '';
-$stmt = $pdo->prepare("SELECT * FROM bills WHERE ref_no = ?");
+$stmt = $conn->prepare("SELECT * FROM bills WHERE ref_no = ?");
 $stmt->execute([$ref]);
-$bill = $stmt->fetch(PDO::FETCH_ASSOC);
+$bill = $stmt->fetch_assoc();
 ?>

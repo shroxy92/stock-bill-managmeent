@@ -1,3 +1,19 @@
+<?php
+// Check authentication
+if (!isset($_SESSION)) {
+    session_start();
+}
+
+if (!isset($_SESSION['user_id']) || !isset($_SESSION['username'])) {
+    header('Location: login.php');
+    exit;
+}
+
+// Prevent caching
+header("Cache-Control: no-cache, no-store, must-revalidate");
+header("Pragma: no-cache");
+header("Expires: 0");
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>

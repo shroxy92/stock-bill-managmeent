@@ -100,7 +100,7 @@ $stmt = $mysqli->prepare("SELECT
   `Action_to_be_taken_by_1`,
   `Remarks_1`,
   `Unnamed__40`
-FROM `vendor` WHERE `id` = ?");
+FROM `vendor_archive` WHERE `id` = ?");
 $stmt->bind_param("i", $id);
 $stmt->execute();
 $res = $stmt->get_result();
